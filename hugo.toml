@@ -1,0 +1,54 @@
+disableKinds = ["taxonomy", "term"] # 👈 加上这行，能顺便把下面那个烦人的 "taxonomy" 警告也彻底消灭！
+
+baseURL = 'https://quan2938.github.io/PersonalHub/'
+title = 'Quan Zhang | Academic Homepage'
+theme = 'hugo-blox-builder'
+
+# 默认语言设为英文
+defaultContentLanguage = 'en'
+hasCJKLanguage = true # 完美支持中文字数统计
+
+[languages]
+  [languages.en]
+    languageName = 'English'
+    contentDir = 'content/en'
+    weight = 1
+    [languages.en.menu]
+      [[languages.en.menu.main]]
+        name = 'Home'
+        url = '/'
+        weight = 10
+      [[languages.en.menu.main]]
+        name = 'Research'
+        url = '/#projects'
+        weight = 20
+      [[languages.en.menu.main]]
+        name = 'Publications'
+        url = '/#publications'
+        weight = 30
+      [[languages.en.menu.main]]
+        name = 'CV'
+        url = '/files/cv.pdf'
+        weight = 40
+
+  [languages.zh]
+    languageName = '中文'
+    contentDir = 'content/zh'
+    weight = 2
+    [languages.zh.menu]
+      [[languages.zh.menu.main]]
+        name = '首页'
+        url = '/'
+        weight = 10
+      [[languages.zh.menu.main]]
+        name = '科学研究'
+        url = '/#projects'
+        weight = 20
+      [[languages.zh.menu.main]]
+        name = '发表论文'
+        url = '/#publications'
+        weight = 30
+      [[languages.zh.menu.main]]
+        name = '个人简历'
+        url = '/files/cv-zh.pdf'
+        weight = 40
